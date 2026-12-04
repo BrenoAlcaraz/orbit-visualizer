@@ -1,0 +1,94 @@
+FILE sheets=6
+
+SHEET 'Product Catalog': 103 data rows, 17 columns
+  [0] header='vertical' filled=103/103 distinct=6 type=text maxlen=39 multi_value_cells=15 
+  [1] header='Catalog Type' filled=103/103 distinct=2 type=text maxlen=17 multi_value_cells=0 
+  [2] header='Product Line' filled=103/103 distinct=22 type=text maxlen=35 multi_value_cells=24 
+  [3] header='Product - marketing name' filled=103/103 distinct=61 type=text maxlen=511 multi_value_cells=22 
+  [4] header='Product SKU - marketing name' filled=103/103 distinct=102 type=text maxlen=52 multi_value_cells=0 
+  [5] header='Product Type' filled=102/103 distinct=2 type=text maxlen=7 multi_value_cells=0 
+  [6] header='Related Products' filled=36/103 distinct=15 type=text maxlen=470 multi_value_cells=8 
+  [7] header='Product internal name' filled=59/103 distinct=53 type=text maxlen=30 multi_value_cells=0 
+  [8] header='status' filled=103/103 distinct=4 type=text maxlen=11 multi_value_cells=0 
+  [9] header='kind' filled=103/103 distinct=1 type=text maxlen=10 multi_value_cells=0 
+  [10] header='next_action' filled=103/103 distinct=5 type=text maxlen=18 multi_value_cells=0 
+  [11] header='owner' filled=94/103 distinct=17 type=text maxlen=62 multi_value_cells=6 
+  [12] header='Commercial Components' filled=0/103 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [13] header='Technical Components' filled=0/103 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [14] header='monthly_cost' filled=0/103 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [15] header='tax_category' filled=0/103 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [16] header='description' filled=0/103 distinct=0 type=text maxlen=0 multi_value_cells=0 
+
+SHEET 'Products2Services': 332 data rows, 6 columns
+  [0] header='Catalog type' filled=332/332 distinct=2 type=text maxlen=17 multi_value_cells=0 
+  [1] header='Standard Product/Designed Solution/Bespoke Solution' filled=331/332 distinct=72 type=text maxlen=684 multi_value_cells=0 
+  [2] header='Commercial Product Components' filled=331/332 distinct=264 type=text maxlen=70 multi_value_cells=0 
+  [3] header='Cardinality' filled=331/332 distinct=14 type=mixed maxlen=9 multi_value_cells=0 
+  [4] header='Services by Domain' filled=325/332 distinct=22 type=text maxlen=104 multi_value_cells=105 
+  [5] header='ArcheType CFS' filled=277/332 distinct=21 type=text maxlen=302 multi_value_cells=70 
+
+SHEET 'Service Catalog CFS-to-RFS': 212 data rows, 11 columns
+  [0] header='CFS ID' filled=212/212 distinct=80 type=text maxlen=12 multi_value_cells=0 
+  [1] header='Service by Domain ' filled=212/212 distinct=8 type=text maxlen=28 multi_value_cells=0 
+  [2] header='CFS Name' filled=212/212 distinct=80 type=text maxlen=42 multi_value_cells=0 
+  [3] header='CFS Description' filled=28/212 distinct=12 type=text maxlen=97 multi_value_cells=9 
+  [4] header='Partial or Full Equivalents, Aliases' filled=0/212 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [5] header='Status' filled=212/212 distinct=3 type=text maxlen=9 multi_value_cells=0 
+  [6] header='Owner' filled=62/212 distinct=2 type=text maxlen=15 multi_value_cells=0 
+  [7] header='Relationship' filled=200/212 distinct=3 type=text maxlen=11 multi_value_cells=0 
+  [8] header='RFS ID' filled=200/212 distinct=99 type=text maxlen=15 multi_value_cells=0 
+  [9] header='RFS' filled=200/212 distinct=99 type=text maxlen=47 multi_value_cells=0 
+  [10] header='Realization Role' filled=200/212 distinct=113 type=text maxlen=75 multi_value_cells=15 
+
+SHEET 'RFS-to-Resources': 111 data rows, 8 columns
+  [0] header='Service ID' filled=111/111 distinct=111 type=text maxlen=15 multi_value_cells=0 unique
+  [1] header='RFS Name' filled=111/111 distinct=110 type=text maxlen=47 multi_value_cells=0 
+  [2] header='Status' filled=57/111 distinct=3 type=text maxlen=9 multi_value_cells=0 
+  [3] header='Purpose' filled=111/111 distinct=109 type=text maxlen=103 multi_value_cells=34 
+  [4] header='Mapped Physical Resources' filled=111/111 distinct=90 type=text maxlen=596 multi_value_cells=83 
+  [5] header='Mapped Logical Resources' filled=111/111 distinct=109 type=text maxlen=499 multi_value_cells=109 
+  [6] header='Mapped Resource Functions' filled=111/111 distinct=98 type=text maxlen=339 multi_value_cells=72 
+  [7] header='Mapping Logic / Boundary' filled=111/111 distinct=68 type=text maxlen=163 multi_value_cells=80 
+
+SHEET 'Resource Catalog': 53 data rows, 15 columns
+  [0] header='id' filled=53/53 distinct=53 type=text maxlen=14 multi_value_cells=0 unique
+  [1] header='domain' filled=53/53 distinct=5 type=text maxlen=19 multi_value_cells=0 
+  [2] header='Type' filled=53/53 distinct=1 type=text maxlen=8 multi_value_cells=0 
+  [3] header='Associated Products' filled=53/53 distinct=18 type=text maxlen=2019 multi_value_cells=53 
+  [4] header='name' filled=53/53 distinct=53 type=text maxlen=43 multi_value_cells=0 unique
+  [5] header='status' filled=53/53 distinct=1 type=text maxlen=9 multi_value_cells=0 
+  [6] header='owner' filled=0/53 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [7] header='next_action' filled=0/53 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [8] header='aliases' filled=0/53 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [9] header='monthly_cost' filled=0/53 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [10] header='tax_category' filled=0/53 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [11] header='description' filled=53/53 distinct=53 type=text maxlen=145 multi_value_cells=14 unique
+  [12] header='P-S-R Attributes' filled=52/53 distinct=48 type=text maxlen=255 multi_value_cells=52 
+  [13] header='Availability/Logistics Attributes' filled=44/53 distinct=34 type=text maxlen=135 multi_value_cells=44 
+  [14] header='Applicability' filled=52/53 distinct=48 type=text maxlen=102 multi_value_cells=36 
+
+SHEET 'Resources-to-Components': 284 data rows, 15 columns
+  [0] header='id' filled=284/284 distinct=284 type=text maxlen=12 multi_value_cells=0 unique
+  [1] header='domain' filled=284/284 distinct=5 type=text maxlen=19 multi_value_cells=0 
+  [2] header='Type' filled=284/284 distinct=3 type=text maxlen=10 multi_value_cells=0 
+  [3] header='Associated Physical Resource' filled=284/284 distinct=14 type=text maxlen=1036 multi_value_cells=283 
+  [4] header='name' filled=284/284 distinct=266 type=text maxlen=56 multi_value_cells=0 
+  [5] header='status' filled=284/284 distinct=1 type=text maxlen=9 multi_value_cells=0 
+  [6] header='owner' filled=0/284 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [7] header='next_action' filled=0/284 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [8] header='aliases' filled=0/284 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [9] header='monthly_cost' filled=0/284 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [10] header='tax_category' filled=0/284 distinct=0 type=text maxlen=0 multi_value_cells=0 
+  [11] header='description' filled=284/284 distinct=280 type=text maxlen=149 multi_value_cells=87 
+  [12] header='P-S-R Attributes' filled=236/284 distinct=227 type=text maxlen=160 multi_value_cells=223 
+  [13] header='Availability/Logistics Attributes' filled=6/284 distinct=6 type=text maxlen=102 multi_value_cells=6 unique
+  [14] header='Applicability' filled=246/284 distinct=237 type=text maxlen=83 multi_value_cells=77 
+
+CROSS-COLUMN OVERLAP (possible foreign keys; no values shown)
+  'Product Catalog'.'status' (4 distinct) <-> 'Service Catalog CFS-to-RFS'.'Status' (3 distinct): 2 shared = 67% of the smaller set
+  'Product Catalog'.'status' (4 distinct) <-> 'RFS-to-Resources'.'Status' (3 distinct): 2 shared = 67% of the smaller set
+  'Products2Services'.'Services by Domain' (22 distinct) <-> 'Service Catalog CFS-to-RFS'.'Service by Domain ' (8 distinct): 6 shared = 75% of the smaller set
+  'Service Catalog CFS-to-RFS'.'Status' (3 distinct) <-> 'RFS-to-Resources'.'Status' (3 distinct): 3 shared = 100% of the smaller set
+  'Service Catalog CFS-to-RFS'.'RFS ID' (99 distinct) <-> 'RFS-to-Resources'.'Service ID' (111 distinct): 96 shared = 97% of the smaller set
+  'Service Catalog CFS-to-RFS'.'RFS' (99 distinct) <-> 'RFS-to-Resources'.'RFS Name' (110 distinct): 99 shared = 100% of the smaller set
+  'Resource Catalog'.'domain' (5 distinct) <-> 'Resources-to-Components'.'domain' (5 distinct): 5 shared = 100% of the smaller set

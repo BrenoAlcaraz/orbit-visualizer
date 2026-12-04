@@ -11,9 +11,9 @@ import { Input } from "@/components/ui/input";
 export const Route = createFileRoute("/_authenticated/admin")({
   head: () => ({
     meta: [
-      { title: "Admin — SES P-S-R Simulator" },
+      { title: "Admin — P-S-R Simulator" },
       { name: "description", content: "Download and upload the P-S-R master data workbook and manage the review team." },
-      { property: "og:title", content: "Admin — SES P-S-R Simulator" },
+      { property: "og:title", content: "Admin — P-S-R Simulator" },
       { property: "og:description", content: "Master data workbook and reviewer management." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -93,7 +93,7 @@ function AdminPage() {
       <section className="space-y-3 rounded-xl border bg-card p-5">
         <h2 className="text-lg font-semibold">P-S-R review team</h2>
         <p className="text-sm text-muted-foreground">Reviewers approve owners' change requests. The person must have signed in once.</p>
-        <div className="flex gap-2"><Input placeholder="name@ses.com" value={email} onChange={(e) => setEmail(e.target.value)} /><Button onClick={grant}>Add</Button></div>
+        <div className="flex gap-2"><Input placeholder="name@example.com" value={email} onChange={(e) => setEmail(e.target.value)} /><Button onClick={grant}>Add</Button></div>
         <ul className="divide-y text-sm">{members.map((m) => (
           <li key={m.user_id + m.role} className="flex items-center gap-2 py-2">
             <span className="flex-1">{m.email}</span><span className="text-xs uppercase text-muted-foreground">{m.role === "admin" ? "Admin" : "P-S-R team"}</span>

@@ -19,17 +19,17 @@ import { standardCatalog } from "@/lib/catalog-solutions";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { solutionComponents, solutionComponentScope } from "@/lib/solution-components";
 import { SolutionBundle } from "@/components/psr/SolutionBundle";
-import sesLogo from "@/assets/ses-logo.png.asset.json";
+import psrLogo from "@/assets/psr-logo.asset.json";
 import orbieAvatar from "@/assets/orbie-avatar.png.asset.json";
 import { psrCatalog } from "@/lib/catalog-presentation";
 
 export const Route = createFileRoute("/_authenticated/")({
   head: () => ({
     meta: [
-      { title: "SES Products, Services, Resources (P-S-R) Visualizer" },
-      { name: "description", content: "Explore SES Products, Services and Resources, track maturity from simulated to operational, and analyse change impact." },
-      { property: "og:title", content: "SES Products, Services, Resources (P-S-R) Visualizer" },
-      { property: "og:description", content: "One workspace for the SES product, service and resource catalog — from concept to operational reality." },
+      { title: "Products, Services, Resources (P-S-R) Visualizer" },
+      { name: "description", content: "Explore Products, Services and Resources, track maturity from simulated to operational, and analyse change impact." },
+      { property: "og:title", content: "Products, Services, Resources (P-S-R) Visualizer" },
+      { property: "og:description", content: "One workspace for the product, service and resource catalog — from concept to operational reality." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -151,8 +151,8 @@ function Workspace() {
       <header className="sticky top-0 z-30 border-b bg-background/90 backdrop-blur">
         <div className="mx-auto flex max-w-[1500px] flex-wrap items-center gap-3 px-4 py-3">
           <div className="visualizer-brand">
-            <Button variant="ghost" className="ses-logo-button" aria-label="SES home" onClick={() => { setPersona("overview"); setCatalogTab("psr"); setDomain(null); setTileSelection(null); setSelected(null); }}>
-              <img src={sesLogo.url} alt="SES" width={213} height={73} className="ses-logo-image" />
+            <Button variant="ghost" className="psr-logo-button" aria-label="Home" onClick={() => { setPersona("overview"); setCatalogTab("psr"); setDomain(null); setTileSelection(null); setSelected(null); }}>
+              <img src={psrLogo.url} alt="Logo" width={213} height={73} className="psr-logo-image" />
             </Button>
             <div className="visualizer-heading">
               <h1>Products, Services, Resources (P-S-R) Visualizer</h1>
@@ -259,10 +259,8 @@ function Workspace() {
           <Assistant
             open={aiOpen}
             onOpenChange={setAiOpen}
-            items={items}
-            relations={data.relations.filter((relation) => byId.has(relation.parent_id) && byId.has(relation.child_id))}
-            evidence={data.evidence}
             byId={byId}
+            selectedItemId={selected}
             onFocus={(id) => { setPersona("overview"); setCatalogTab("psr"); setDomain(null); setTileSelection(null); setSelected(id); }}
             onOpen={setOpenId}
           />

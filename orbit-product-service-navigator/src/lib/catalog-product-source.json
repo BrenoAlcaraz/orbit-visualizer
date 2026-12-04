@@ -1,0 +1,2876 @@
+{
+  "sourceFile": "PSR-Synthetic_Catalog.xlsx",
+  "aliases": [
+    {
+      "item_id": "p--product-001",
+      "value": "Product 200",
+      "sourceRow": 2
+    },
+    {
+      "item_id": "p--product-002",
+      "value": "Product 200",
+      "sourceRow": 3
+    },
+    {
+      "item_id": "p--product-003",
+      "value": "Product 200",
+      "sourceRow": 4
+    },
+    {
+      "item_id": "p--product-004",
+      "value": "Product 200",
+      "sourceRow": 5
+    },
+    {
+      "item_id": "p--product-005",
+      "value": "Product 200",
+      "sourceRow": 6
+    },
+    {
+      "item_id": "p--product-006",
+      "value": "Product 200",
+      "sourceRow": 7
+    },
+    {
+      "item_id": "p--product-007",
+      "value": "Product 200",
+      "sourceRow": 8
+    },
+    {
+      "item_id": "p--product-008",
+      "value": "Product 200",
+      "sourceRow": 9
+    },
+    {
+      "item_id": "p--product-009",
+      "value": "Product 200",
+      "sourceRow": 10
+    },
+    {
+      "item_id": "p--product-010",
+      "value": "Product 200",
+      "sourceRow": 11
+    },
+    {
+      "item_id": "p--product-011",
+      "value": "Product 200",
+      "sourceRow": 12
+    },
+    {
+      "item_id": "p--product-012",
+      "value": "Product 200",
+      "sourceRow": 13
+    },
+    {
+      "item_id": "p--product-013",
+      "value": "Product 200",
+      "sourceRow": 14
+    },
+    {
+      "item_id": "p--product-014",
+      "value": "Product 200",
+      "sourceRow": 15
+    },
+    {
+      "item_id": "p--product-015",
+      "value": "Product 200",
+      "sourceRow": 16
+    },
+    {
+      "item_id": "p--product-016",
+      "value": "Product 200",
+      "sourceRow": 17
+    },
+    {
+      "item_id": "p--product-017",
+      "value": "Product 201, Product 202, Product 203, Product 204, Product 205",
+      "sourceRow": 18
+    },
+    {
+      "item_id": "p--product-018",
+      "value": "Product 206",
+      "sourceRow": 19
+    },
+    {
+      "item_id": "p--product-019",
+      "value": "Product 207, Product 208",
+      "sourceRow": 20
+    },
+    {
+      "item_id": "p--product-020",
+      "value": "Product 207, Product 208",
+      "sourceRow": 21
+    },
+    {
+      "item_id": "p--product-022",
+      "value": "Product 209, Product 210, Product 211",
+      "sourceRow": 23
+    },
+    {
+      "item_id": "p--product-023",
+      "value": "Product 212 | Product 213, Product 212 | Product 214, Product 212 | Product 215, Product 212 | Product 216, Product 217, Product 218, Product 219, Product 220, Product 221, Product 222, Product 223, Product 224, Product 225, Product 226, Product 227, Product 228, Product 229, Product 230",
+      "sourceRow": 24
+    },
+    {
+      "item_id": "p--product-026",
+      "value": "Product 231",
+      "sourceRow": 27
+    },
+    {
+      "item_id": "p--product-027",
+      "value": "Product 231",
+      "sourceRow": 28
+    },
+    {
+      "item_id": "p--product-028",
+      "value": "Product 232, Product 233",
+      "sourceRow": 29
+    },
+    {
+      "item_id": "p--product-029",
+      "value": "Product 232, Product 233",
+      "sourceRow": 30
+    },
+    {
+      "item_id": "p--product-031",
+      "value": "Product 234, Product 235",
+      "sourceRow": 32
+    },
+    {
+      "item_id": "p--product-032",
+      "value": "Product 236",
+      "sourceRow": 33
+    },
+    {
+      "item_id": "p--product-035",
+      "value": "Product 237",
+      "sourceRow": 36
+    },
+    {
+      "item_id": "p--product-037",
+      "value": "Product 238",
+      "sourceRow": 38
+    },
+    {
+      "item_id": "p--product-038",
+      "value": "Product 238",
+      "sourceRow": 39
+    },
+    {
+      "item_id": "p--product-039",
+      "value": "Product 239",
+      "sourceRow": 40
+    },
+    {
+      "item_id": "p--product-047",
+      "value": "Product 240",
+      "sourceRow": 48
+    },
+    {
+      "item_id": "p--product-048",
+      "value": "Product 241",
+      "sourceRow": 49
+    },
+    {
+      "item_id": "p--product-069",
+      "value": "Product 200",
+      "sourceRow": 71
+    },
+    {
+      "item_id": "p--product-070",
+      "value": "Product 200",
+      "sourceRow": 72
+    }
+  ],
+  "components": [
+    {
+      "sourceProduct": "Product 185",
+      "name": "Product 015",
+      "cardinality": "1",
+      "sourceRow": 23,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058",
+      "item_id": "p--product-015-r64"
+    },
+    {
+      "sourceProduct": "Product 194",
+      "name": "Component 043",
+      "cardinality": "1",
+      "sourceRow": 61,
+      "servicesByDomain": "Satellite Services",
+      "archetypeCFS": "CFS 085",
+      "item_id": "p--product-079"
+    },
+    {
+      "sourceProduct": "Product 195",
+      "name": "Component 043",
+      "cardinality": "1",
+      "sourceRow": 61,
+      "servicesByDomain": "Satellite Services",
+      "archetypeCFS": "CFS 085",
+      "item_id": "p--product-079"
+    },
+    {
+      "sourceProduct": "Product 194",
+      "name": "Component 044",
+      "cardinality": "1",
+      "sourceRow": 62,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020",
+      "item_id": "p--product-079"
+    },
+    {
+      "sourceProduct": "Product 195",
+      "name": "Component 044",
+      "cardinality": "1",
+      "sourceRow": 62,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020",
+      "item_id": "p--product-079"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 081",
+      "cardinality": "1 to many",
+      "sourceRow": 77,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "1 to many",
+      "sourceRow": 78,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 081",
+      "cardinality": "1 to many",
+      "sourceRow": 92,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "1 to many",
+      "sourceRow": 93,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 081",
+      "cardinality": "1 to many",
+      "sourceRow": 108,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 109,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 081",
+      "cardinality": "1 to many",
+      "sourceRow": 122,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 123,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 081",
+      "cardinality": "1 to many",
+      "sourceRow": 136,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 137,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 160,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 183,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 206,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 227,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0...1",
+      "sourceRow": 250,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 098",
+      "name": "Component 181",
+      "cardinality": "1",
+      "sourceRow": 255,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002",
+      "item_id": "p--product-098"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0…N",
+      "sourceRow": 278,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    },
+    {
+      "sourceProduct": "Product 080",
+      "name": "Product 082",
+      "cardinality": "0…N",
+      "sourceRow": 303,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 084",
+      "item_id": "p--product-080"
+    }
+  ],
+  "unmappedComponents": [
+    {
+      "sourceProduct": "Product 242\nProduct 243\nProduct 244\nProduct 245\nProduct 246\nProduct 247",
+      "name": "Component 001",
+      "cardinality": "1",
+      "sourceRow": 2,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 057,  CFS 058, CFS 059, CFS 060, CFS 061, CFS 062, CFS 063, CFS 064, CFS 065, CFS 066, CFS 067, CFS 068"
+    },
+    {
+      "sourceProduct": "Product 242\nProduct 243\nProduct 244\nProduct 245",
+      "name": "Component 002",
+      "cardinality": "1",
+      "sourceRow": 3,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 057,  CFS 058, CFS 059, CFS 060, CFS 061, CFS 062, CFS 063, CFS 064, CFS 065, CFS 066, CFS 067, CFS 068"
+    },
+    {
+      "sourceProduct": "Product 242\nProduct 243",
+      "name": "Component 003",
+      "cardinality": "1",
+      "sourceRow": 4,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 057,  CFS 058, CFS 059, CFS 060, CFS 061, CFS 062, CFS 063, CFS 064, CFS 065, CFS 066, CFS 067, CFS 068"
+    },
+    {
+      "sourceProduct": "Product 246\nProduct 247",
+      "name": "Component 004",
+      "cardinality": "1",
+      "sourceRow": 5,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 057,  CFS 058, CFS 059, CFS 060, CFS 061, CFS 062, CFS 063, CFS 064, CFS 065, CFS 066, CFS 067, CFS 068"
+    },
+    {
+      "sourceProduct": "Product 246\nProduct 247",
+      "name": "Component 005",
+      "cardinality": "1",
+      "sourceRow": 6,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 057,  CFS 058, CFS 059, CFS 060, CFS 061, CFS 062, CFS 063, CFS 064, CFS 065, CFS 066, CFS 067, CFS 068"
+    },
+    {
+      "sourceProduct": "Component 001\nComponent 002\nProduct 248",
+      "name": "Component 006",
+      "cardinality": "O to many",
+      "sourceRow": 7,
+      "servicesByDomain": "Media Services",
+      "archetypeCFS": "CFS 062"
+    },
+    {
+      "sourceProduct": "Component 001\nComponent 002\nProduct 248",
+      "name": "Component 007",
+      "cardinality": "O to many",
+      "sourceRow": 8,
+      "servicesByDomain": "Media Services",
+      "archetypeCFS": "CFS 062"
+    },
+    {
+      "sourceProduct": "Component 001\nComponent 002\nProduct 248",
+      "name": "Component 008",
+      "cardinality": "O to many",
+      "sourceRow": 9,
+      "servicesByDomain": "Media Services",
+      "archetypeCFS": "CFS 063"
+    },
+    {
+      "sourceProduct": "Component 001\nComponent 002\nProduct 248",
+      "name": "Component 009",
+      "cardinality": "O to many",
+      "sourceRow": 10,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services,",
+      "archetypeCFS": "CFS 064, CFS 065, CFS 066, CFS 067"
+    },
+    {
+      "sourceProduct": "Product 176\nProduct 177\nProduct 178\nProduct 179\nProduct 249",
+      "name": "Product 058",
+      "cardinality": "0 to 1",
+      "sourceRow": 11,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058"
+    },
+    {
+      "sourceProduct": "Product 176\nProduct 177\nProduct 178\nProduct 179\nProduct 249",
+      "name": "Product 059",
+      "cardinality": "0 to 1",
+      "sourceRow": 12,
+      "servicesByDomain": "Media Services",
+      "archetypeCFS": "CFS 059, CFS 060, CFS 061, CFS 062, CFS 063"
+    },
+    {
+      "sourceProduct": "Product 177\nProduct 178",
+      "name": "Component 010",
+      "cardinality": "0 to 1",
+      "sourceRow": 13,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 064, CFS 065, CFS 067, CFS 066"
+    },
+    {
+      "sourceProduct": "Product 176\nProduct 179\nProduct 249",
+      "name": "Product 060",
+      "cardinality": "0 to 1",
+      "sourceRow": 14,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Media Services",
+      "archetypeCFS": "CFS 064, CFS 065, CFS 067, CFS 066"
+    },
+    {
+      "sourceProduct": "Product 176\nProduct 177\nProduct 178\nProduct 179\nProduct 249",
+      "name": "Product 061",
+      "cardinality": "0 to 1",
+      "sourceRow": 15,
+      "servicesByDomain": "Monitoring Services",
+      "archetypeCFS": "CFS 068"
+    },
+    {
+      "sourceProduct": "Product 250\nProduct 251",
+      "name": "Product 058",
+      "cardinality": "1",
+      "sourceRow": 17,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058"
+    },
+    {
+      "sourceProduct": "Product 252",
+      "name": "Product 058",
+      "cardinality": "0 to 1",
+      "sourceRow": 18,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058"
+    },
+    {
+      "sourceProduct": "Product 250\nProduct 251",
+      "name": "Component 010",
+      "cardinality": "1",
+      "sourceRow": 19,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058"
+    },
+    {
+      "sourceProduct": "Product 252",
+      "name": "Component 010",
+      "cardinality": "0 to 1",
+      "sourceRow": 20,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services",
+      "archetypeCFS": "CFS 057,  CFS 058"
+    },
+    {
+      "sourceProduct": "Product 251",
+      "name": "Product 059",
+      "cardinality": "0 to 1",
+      "sourceRow": 21,
+      "servicesByDomain": "Media Services",
+      "archetypeCFS": "CFS 059, CFS 060, CFS 061, CFS 062, CFS 063"
+    },
+    {
+      "sourceProduct": "Product 253\nProduct 250\nProduct 251",
+      "name": "Component 011",
+      "cardinality": "1",
+      "sourceRow": 22,
+      "servicesByDomain": "Satellite Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 186",
+      "name": "Product 063",
+      "cardinality": "1",
+      "sourceRow": 24,
+      "servicesByDomain": "STB Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 186",
+      "name": "Product 064",
+      "cardinality": "1",
+      "sourceRow": 25,
+      "servicesByDomain": "Backend Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 188",
+      "name": "Product 067",
+      "cardinality": "1",
+      "sourceRow": 26,
+      "servicesByDomain": "Not Applicable",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 188",
+      "name": "Product 068",
+      "cardinality": "0 or 1",
+      "sourceRow": 27,
+      "servicesByDomain": "Not Applicable",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 187",
+      "name": "Product 061",
+      "cardinality": "1",
+      "sourceRow": 28,
+      "servicesByDomain": "Not Applicable",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 187",
+      "name": "Component 012",
+      "cardinality": "1",
+      "sourceRow": 29,
+      "servicesByDomain": "Not Applicable",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 013",
+      "cardinality": "1..N",
+      "sourceRow": 30,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 014",
+      "cardinality": "1",
+      "sourceRow": 31,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 015",
+      "cardinality": "1",
+      "sourceRow": 32,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 016",
+      "cardinality": "0..N",
+      "sourceRow": 33,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 017",
+      "cardinality": "1",
+      "sourceRow": 34,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 018",
+      "cardinality": "0..1",
+      "sourceRow": 35,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 019",
+      "cardinality": "0..1",
+      "sourceRow": 36,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 020",
+      "cardinality": "0..1",
+      "sourceRow": 37,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 021",
+      "cardinality": "0..1",
+      "sourceRow": 38,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 189",
+      "name": "Component 022",
+      "cardinality": "0..1",
+      "sourceRow": 39,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 016\nComponent 036\nComponent 026",
+      "name": "Product 080",
+      "cardinality": "0..N",
+      "sourceRow": 40,
+      "servicesByDomain": "Terminal Servies",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 023",
+      "cardinality": "1..N",
+      "sourceRow": 41,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 024",
+      "cardinality": "1",
+      "sourceRow": 42,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 025",
+      "cardinality": "1",
+      "sourceRow": 43,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 026",
+      "cardinality": "0..N",
+      "sourceRow": 44,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 027",
+      "cardinality": "1",
+      "sourceRow": 45,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 028",
+      "cardinality": "0..1",
+      "sourceRow": 46,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 029",
+      "cardinality": "0..1",
+      "sourceRow": 47,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 030",
+      "cardinality": "0..1",
+      "sourceRow": 48,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 031",
+      "cardinality": "0..1",
+      "sourceRow": 49,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 190",
+      "name": "Component 032",
+      "cardinality": "0..1",
+      "sourceRow": 50,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 033",
+      "cardinality": "0..1",
+      "sourceRow": 51,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 034",
+      "cardinality": "1",
+      "sourceRow": 52,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 035",
+      "cardinality": "1",
+      "sourceRow": 53,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 036",
+      "cardinality": "0..N",
+      "sourceRow": 54,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 037",
+      "cardinality": "1",
+      "sourceRow": 55,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 038",
+      "cardinality": "0..1",
+      "sourceRow": 56,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 039",
+      "cardinality": "0..1",
+      "sourceRow": 57,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 040",
+      "cardinality": "0..1",
+      "sourceRow": 58,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 041",
+      "cardinality": "0..1",
+      "sourceRow": 59,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 191",
+      "name": "Component 042",
+      "cardinality": "0..1",
+      "sourceRow": 60,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 045",
+      "cardinality": "1 to many",
+      "sourceRow": 63,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 045",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 64,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 045",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 65,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 046",
+      "cardinality": "0...1",
+      "sourceRow": 66,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 047",
+      "cardinality": "0...1",
+      "sourceRow": 67,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 048",
+      "cardinality": "0...many",
+      "sourceRow": 68,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 255\nComponent 048",
+      "name": "Component 049",
+      "cardinality": "0..many",
+      "sourceRow": 69,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 050",
+      "cardinality": "1",
+      "sourceRow": 70,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 051",
+      "cardinality": "0...1",
+      "sourceRow": 71,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 052",
+      "cardinality": "0...1",
+      "sourceRow": 72,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 053",
+      "cardinality": "0...1",
+      "sourceRow": 73,
+      "servicesByDomain": "Regulatory Service",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 054",
+      "cardinality": "0...1",
+      "sourceRow": 74,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 254",
+      "name": "Component 055",
+      "cardinality": "0...1",
+      "sourceRow": 75,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 048",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 76,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 056",
+      "cardinality": "1 to many",
+      "sourceRow": 79,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 056",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 80,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 056",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 81,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 057",
+      "cardinality": "0...1",
+      "sourceRow": 82,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 058",
+      "cardinality": "0...1",
+      "sourceRow": 83,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 059",
+      "cardinality": "0...many",
+      "sourceRow": 84,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 060",
+      "cardinality": "1",
+      "sourceRow": 85,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 061",
+      "cardinality": "0...1",
+      "sourceRow": 86,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 062",
+      "cardinality": "0...1",
+      "sourceRow": 87,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 063",
+      "cardinality": "0...1",
+      "sourceRow": 88,
+      "servicesByDomain": "Regulatory Service",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 064",
+      "cardinality": "0...1",
+      "sourceRow": 89,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 256",
+      "name": "Component 065",
+      "cardinality": "0...1",
+      "sourceRow": 90,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 059",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 91,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 066",
+      "cardinality": "1 to many",
+      "sourceRow": 94,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 258",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 95,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Product 258",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 96,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 067",
+      "cardinality": "1",
+      "sourceRow": 97,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 068",
+      "cardinality": "0..1",
+      "sourceRow": 98,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 069",
+      "cardinality": "0..many",
+      "sourceRow": 99,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Component 068\nComponent 069",
+      "name": "Component 070",
+      "cardinality": "0..many",
+      "sourceRow": 100,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 071",
+      "cardinality": "1",
+      "sourceRow": 101,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 072",
+      "cardinality": "0...1",
+      "sourceRow": 102,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 073",
+      "cardinality": "0...1",
+      "sourceRow": 103,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 074",
+      "cardinality": "0...1",
+      "sourceRow": 104,
+      "servicesByDomain": "Regulatory Service",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 075",
+      "cardinality": "0...1",
+      "sourceRow": 105,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 257",
+      "name": "Component 076",
+      "cardinality": "0...1",
+      "sourceRow": 106,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 068\nComponent 069",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 107,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 077",
+      "cardinality": "1 to many",
+      "sourceRow": 110,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 260",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 111,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Product 260",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 112,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 078",
+      "cardinality": "0..1",
+      "sourceRow": 113,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 079",
+      "cardinality": "0..many",
+      "sourceRow": 114,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 080",
+      "cardinality": "1",
+      "sourceRow": 115,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 081",
+      "cardinality": "0...1",
+      "sourceRow": 116,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 082",
+      "cardinality": "0...1",
+      "sourceRow": 117,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 083",
+      "cardinality": "0...1",
+      "sourceRow": 118,
+      "servicesByDomain": "Regulatory Service",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 084",
+      "cardinality": "0...1",
+      "sourceRow": 119,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 259",
+      "name": "Component 085",
+      "cardinality": "0...1",
+      "sourceRow": 120,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 079",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 121,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 086",
+      "cardinality": "1 to many",
+      "sourceRow": 124,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 260",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 125,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Product 260",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 126,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 087",
+      "cardinality": "0..1",
+      "sourceRow": 127,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 088",
+      "cardinality": "0..many",
+      "sourceRow": 128,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 089",
+      "cardinality": "1",
+      "sourceRow": 129,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 090",
+      "cardinality": "0...1",
+      "sourceRow": 130,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 091",
+      "cardinality": "0...1",
+      "sourceRow": 131,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 092",
+      "cardinality": "0...1",
+      "sourceRow": 132,
+      "servicesByDomain": "Regulatory Service",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 093",
+      "cardinality": "0...1",
+      "sourceRow": 133,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 261",
+      "name": "Component 094",
+      "cardinality": "0...1",
+      "sourceRow": 134,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 088",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 135,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 095",
+      "cardinality": "1 to many",
+      "sourceRow": 138,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 095",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 139,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 095",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 140,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 095",
+      "name": "Product 071",
+      "cardinality": "0...1",
+      "sourceRow": 141,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 095",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 142,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 096",
+      "cardinality": "0..1",
+      "sourceRow": 143,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 097",
+      "cardinality": "0..many",
+      "sourceRow": 144,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 098",
+      "cardinality": "1",
+      "sourceRow": 145,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 099",
+      "cardinality": "0...1",
+      "sourceRow": 146,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 100",
+      "cardinality": "0...1",
+      "sourceRow": 147,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 101",
+      "cardinality": "0...1",
+      "sourceRow": 148,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 102",
+      "cardinality": "0…1",
+      "sourceRow": 149,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 103",
+      "cardinality": "0…1",
+      "sourceRow": 150,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 104",
+      "cardinality": "0…1",
+      "sourceRow": 151,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 105",
+      "cardinality": "0…1",
+      "sourceRow": 152,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 106",
+      "cardinality": "0…1",
+      "sourceRow": 153,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 107",
+      "cardinality": "0…1",
+      "sourceRow": 154,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 108",
+      "cardinality": "0…1",
+      "sourceRow": 155,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 109",
+      "cardinality": "0…1",
+      "sourceRow": 156,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 110",
+      "cardinality": "0...1",
+      "sourceRow": 157,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 262",
+      "name": "Component 111",
+      "cardinality": "0...1",
+      "sourceRow": 158,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 097",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 159,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 112",
+      "cardinality": "1 to many",
+      "sourceRow": 161,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 112",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 162,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 112",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 163,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 112",
+      "name": "Product 071",
+      "cardinality": "0...1",
+      "sourceRow": 164,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 112",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 165,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 113",
+      "cardinality": "0..1",
+      "sourceRow": 166,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 114",
+      "cardinality": "0..many",
+      "sourceRow": 167,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 115",
+      "cardinality": "1",
+      "sourceRow": 168,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 116",
+      "cardinality": "0...1",
+      "sourceRow": 169,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 117",
+      "cardinality": "0...1",
+      "sourceRow": 170,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 118",
+      "cardinality": "0...1",
+      "sourceRow": 171,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 119",
+      "cardinality": "0…1",
+      "sourceRow": 172,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 120",
+      "cardinality": "0…1",
+      "sourceRow": 173,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 121",
+      "cardinality": "0…1",
+      "sourceRow": 174,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 122",
+      "cardinality": "0…1",
+      "sourceRow": 175,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 123",
+      "cardinality": "0…1",
+      "sourceRow": 176,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 124",
+      "cardinality": "0…1",
+      "sourceRow": 177,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 125",
+      "cardinality": "0…1",
+      "sourceRow": 178,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 126",
+      "cardinality": "0…1",
+      "sourceRow": 179,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 127",
+      "cardinality": "0...1",
+      "sourceRow": 180,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 263",
+      "name": "Component 128",
+      "cardinality": "0...1",
+      "sourceRow": 181,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 114",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 182,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 129",
+      "cardinality": "1 to many",
+      "sourceRow": 184,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 129",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 185,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 129",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 186,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 129",
+      "name": "Product 071",
+      "cardinality": "0...1",
+      "sourceRow": 187,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 129",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 188,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 130",
+      "cardinality": "0..1",
+      "sourceRow": 189,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 131",
+      "cardinality": "0..many",
+      "sourceRow": 190,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 132",
+      "cardinality": "1",
+      "sourceRow": 191,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 133",
+      "cardinality": "0...1",
+      "sourceRow": 192,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 134",
+      "cardinality": "0...1",
+      "sourceRow": 193,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 135",
+      "cardinality": "0...1",
+      "sourceRow": 194,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 136",
+      "cardinality": "0…1",
+      "sourceRow": 195,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 137",
+      "cardinality": "0…1",
+      "sourceRow": 196,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 138",
+      "cardinality": "0…1",
+      "sourceRow": 197,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 139",
+      "cardinality": "0…1",
+      "sourceRow": 198,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 140",
+      "cardinality": "0…1",
+      "sourceRow": 199,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 141",
+      "cardinality": "0…1",
+      "sourceRow": 200,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 142",
+      "cardinality": "0…1",
+      "sourceRow": 201,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 143",
+      "cardinality": "0…1",
+      "sourceRow": 202,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 144",
+      "cardinality": "0...1",
+      "sourceRow": 203,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 264",
+      "name": "Component 145",
+      "cardinality": "0...1",
+      "sourceRow": 204,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 131",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 205,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 146",
+      "cardinality": "1 to many",
+      "sourceRow": 207,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 146",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 208,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 146",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 209,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 146",
+      "name": "Product 071",
+      "cardinality": "0…N",
+      "sourceRow": 210,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 146",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 211,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 147",
+      "cardinality": "0..1",
+      "sourceRow": 212,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 148",
+      "cardinality": "1 to many",
+      "sourceRow": 213,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 149",
+      "cardinality": "1",
+      "sourceRow": 214,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 150",
+      "cardinality": "0...1",
+      "sourceRow": 215,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 151",
+      "cardinality": "0...1",
+      "sourceRow": 216,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 152",
+      "cardinality": "0...1",
+      "sourceRow": 217,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 153",
+      "cardinality": "0…1",
+      "sourceRow": 218,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 154",
+      "cardinality": "0…1",
+      "sourceRow": 219,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 155",
+      "cardinality": "0…1",
+      "sourceRow": 220,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 156",
+      "cardinality": "0…1",
+      "sourceRow": 221,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 157",
+      "cardinality": "0…1",
+      "sourceRow": 222,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 158",
+      "cardinality": "0…1",
+      "sourceRow": 223,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 159",
+      "cardinality": "0…1",
+      "sourceRow": 224,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 265",
+      "name": "Component 160",
+      "cardinality": "0…1",
+      "sourceRow": 225,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 148",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 226,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 161",
+      "cardinality": "1 to many",
+      "sourceRow": 228,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 161",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 229,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 161",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 230,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 161",
+      "name": "Product 071",
+      "cardinality": "0...1",
+      "sourceRow": 231,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 161",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 232,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 162",
+      "cardinality": "0..1",
+      "sourceRow": 233,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 163",
+      "cardinality": "0..many",
+      "sourceRow": 234,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 164",
+      "cardinality": "1",
+      "sourceRow": 235,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 165",
+      "cardinality": "0...1",
+      "sourceRow": 236,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 166",
+      "cardinality": "0...1",
+      "sourceRow": 237,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 167",
+      "cardinality": "0...1",
+      "sourceRow": 238,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 168",
+      "cardinality": "0…1",
+      "sourceRow": 239,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 169",
+      "cardinality": "0…1",
+      "sourceRow": 240,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 170",
+      "cardinality": "0…1",
+      "sourceRow": 241,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 171",
+      "cardinality": "0…1",
+      "sourceRow": 242,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 172",
+      "cardinality": "0…1",
+      "sourceRow": 243,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 173",
+      "cardinality": "0…1",
+      "sourceRow": 244,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 174",
+      "cardinality": "0…1",
+      "sourceRow": 245,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 175",
+      "cardinality": "0…1",
+      "sourceRow": 246,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 176",
+      "cardinality": "0...1",
+      "sourceRow": 247,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 266",
+      "name": "Component 177",
+      "cardinality": "0...1",
+      "sourceRow": 248,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 163",
+      "name": "Product 080",
+      "cardinality": "1 to many",
+      "sourceRow": 249,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 184",
+      "name": "Component 178",
+      "cardinality": "0..1",
+      "sourceRow": 251,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 178",
+      "name": "Component 179",
+      "cardinality": "0...1",
+      "sourceRow": 252,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 178",
+      "name": "Component 180",
+      "cardinality": "0...1",
+      "sourceRow": 253,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Product 184",
+      "name": "Product 098",
+      "cardinality": "0..many",
+      "sourceRow": 254,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 184",
+      "name": "Product 099",
+      "cardinality": "0...1",
+      "sourceRow": 256,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 184",
+      "name": "Product 062",
+      "cardinality": "0..N",
+      "sourceRow": 257,
+      "servicesByDomain": "Gateway Colocation",
+      "archetypeCFS": "CFS 038"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 182",
+      "cardinality": "1 to many",
+      "sourceRow": 258,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 182",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 259,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 182",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 260,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 182",
+      "name": "Product 071",
+      "cardinality": "0…N",
+      "sourceRow": 261,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 182",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 262,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 183",
+      "cardinality": "1",
+      "sourceRow": 263,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 184",
+      "cardinality": "1 to many",
+      "sourceRow": 264,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 185",
+      "cardinality": "1",
+      "sourceRow": 265,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 186",
+      "cardinality": "0...1",
+      "sourceRow": 266,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 187",
+      "cardinality": "0...1",
+      "sourceRow": 267,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 188",
+      "cardinality": "0...1",
+      "sourceRow": 268,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 189",
+      "cardinality": "0…1",
+      "sourceRow": 269,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 190",
+      "cardinality": "0…1",
+      "sourceRow": 270,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 191",
+      "cardinality": "0…1",
+      "sourceRow": 271,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 192",
+      "cardinality": "0…1",
+      "sourceRow": 272,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 193",
+      "cardinality": "0…1",
+      "sourceRow": 273,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 194",
+      "cardinality": "0…1",
+      "sourceRow": 274,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 195",
+      "cardinality": "0…1",
+      "sourceRow": 275,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 192",
+      "name": "Component 196",
+      "cardinality": "0…1",
+      "sourceRow": 276,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Component 184",
+      "name": "Product 080",
+      "cardinality": "2 to many",
+      "sourceRow": 277,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 197",
+      "cardinality": "1 to many",
+      "sourceRow": 279,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 197",
+      "name": "Product 073",
+      "cardinality": "0...1",
+      "sourceRow": 280,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 197",
+      "name": "Product 074",
+      "cardinality": "0...1",
+      "sourceRow": 281,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 197",
+      "name": "Product 071",
+      "cardinality": "0…N",
+      "sourceRow": 282,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 197",
+      "name": "Product 072",
+      "cardinality": "0…N",
+      "sourceRow": 283,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 198",
+      "cardinality": "0..1",
+      "sourceRow": 284,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 199",
+      "cardinality": "1",
+      "sourceRow": 285,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 200",
+      "cardinality": "1 to many",
+      "sourceRow": 286,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 201",
+      "cardinality": "0..1",
+      "sourceRow": 287,
+      "servicesByDomain": "Platform Services, Gateway Services",
+      "archetypeCFS": "CFS 041, CFS 036"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 202",
+      "cardinality": "1",
+      "sourceRow": 288,
+      "servicesByDomain": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 203",
+      "cardinality": "0...1",
+      "sourceRow": 289,
+      "servicesByDomain": "Platform Services",
+      "archetypeCFS": "CFS 041"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 204",
+      "cardinality": "0...1",
+      "sourceRow": 290,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 205",
+      "cardinality": "0...1",
+      "sourceRow": 291,
+      "servicesByDomain": "Tax Services",
+      "archetypeCFS": "CFS 084"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 206",
+      "cardinality": "0…1",
+      "sourceRow": 292,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 207",
+      "cardinality": "0…1",
+      "sourceRow": 293,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 208",
+      "cardinality": "0…1",
+      "sourceRow": 294,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 209",
+      "cardinality": "0…1",
+      "sourceRow": 295,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 210",
+      "cardinality": "0…1",
+      "sourceRow": 296,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 211",
+      "cardinality": "0…1",
+      "sourceRow": 297,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 212",
+      "cardinality": "0…1",
+      "sourceRow": 298,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 213",
+      "cardinality": "0…1",
+      "sourceRow": 299,
+      "servicesByDomain": "Professional Services",
+      "archetypeCFS": "CFS 082"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 214",
+      "cardinality": "0…1",
+      "sourceRow": 300,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Product 193",
+      "name": "Component 215",
+      "cardinality": "0…1",
+      "sourceRow": 301,
+      "servicesByDomain": "Platform Services, Terrestrial Services",
+      "archetypeCFS": "CFS 083, CFS 081"
+    },
+    {
+      "sourceProduct": "Component 200",
+      "name": "Product 080",
+      "cardinality": "2 to many",
+      "sourceRow": 302,
+      "servicesByDomain": "Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 267",
+      "name": "Component 216",
+      "cardinality": "1",
+      "sourceRow": 304,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Component 216",
+      "name": "Component 217",
+      "cardinality": "1",
+      "sourceRow": 305,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 047"
+    },
+    {
+      "sourceProduct": "Component 216",
+      "name": "Component 218",
+      "cardinality": "1",
+      "sourceRow": 306,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": "CFS 086"
+    },
+    {
+      "sourceProduct": "Component 216",
+      "name": "Component 219",
+      "cardinality": "1",
+      "sourceRow": 307,
+      "servicesByDomain": "Terrestrial Network Services",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 267",
+      "name": "Component 220",
+      "cardinality": "1..N",
+      "sourceRow": 308,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 221",
+      "cardinality": "1",
+      "sourceRow": 309,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 222",
+      "cardinality": "0..1",
+      "sourceRow": 310,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 223",
+      "cardinality": "0..1",
+      "sourceRow": 311,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 224",
+      "cardinality": "0..1",
+      "sourceRow": 312,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 225",
+      "cardinality": "0..1",
+      "sourceRow": 313,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 226",
+      "cardinality": "0..1",
+      "sourceRow": 314,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 227",
+      "cardinality": "0..1",
+      "sourceRow": 315,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 228",
+      "cardinality": "0..1",
+      "sourceRow": 316,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 229",
+      "cardinality": "0..1",
+      "sourceRow": 317,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 230",
+      "cardinality": "0..1",
+      "sourceRow": 318,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 231",
+      "cardinality": "0..1",
+      "sourceRow": 319,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 232",
+      "cardinality": "0..1",
+      "sourceRow": 320,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 233",
+      "cardinality": "0..1",
+      "sourceRow": 321,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 234",
+      "cardinality": "0..1",
+      "sourceRow": 322,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 235",
+      "cardinality": "0..1",
+      "sourceRow": 323,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 236",
+      "cardinality": "0..1",
+      "sourceRow": 324,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 237",
+      "cardinality": "0..1",
+      "sourceRow": 325,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 238",
+      "cardinality": "0..1",
+      "sourceRow": 326,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Component 220",
+      "name": "Component 239",
+      "cardinality": "0..1",
+      "sourceRow": 327,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 223\nComponent 224\nComponent 225\nComponent 226\nComponent 227",
+      "name": "Component 240",
+      "cardinality": "0..1",
+      "sourceRow": 328,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 228\nComponent 229\nComponent 230\nComponent 231\nComponent 232\nComponent 233",
+      "name": "Component 241",
+      "cardinality": "0..1",
+      "sourceRow": 329,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 234\nComponent 235\nComponent 236\nComponent 237\nComponent 238\nComponent 239",
+      "name": "Component 242",
+      "cardinality": "0..1",
+      "sourceRow": 330,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 002"
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 223\nComponent 224\nComponent 225\nComponent 226\nComponent 227\nComponent 228\nComponent 229\nComponent 230\nComponent 231\nComponent 232\nComponent 233\nComponent 234\nComponent 235\nComponent 236\nComponent 237\nComponent 238\nComponent 239",
+      "name": "Component 243",
+      "cardinality": "1",
+      "sourceRow": 331,
+      "servicesByDomain": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "archetypeCFS": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 224\nComponent 226\nComponent 228\nComponent 230\nComponent 232\nComponent 234\nComponent 236\nComponent 238",
+      "name": "Component 244",
+      "cardinality": "0..1",
+      "sourceRow": 332,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    },
+    {
+      "sourceProduct": "Product 268\nComponent 223\nComponent 225\nComponent 227\nComponent 229\nComponent 231\nComponent 233\nComponent 235\nComponent 237\nComponent 239",
+      "name": "Component 245",
+      "cardinality": "0..1",
+      "sourceRow": 333,
+      "servicesByDomain": "",
+      "archetypeCFS": ""
+    }
+  ]
+}

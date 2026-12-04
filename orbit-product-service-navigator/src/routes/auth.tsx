@@ -25,10 +25,10 @@ export const Route = createFileRoute("/auth")({
   },
   head: () => ({
     meta: [
-      { title: "Sign in — SES P-S-R Visualizer" },
-      { name: "description", content: "Sign in with your SES company account to open the P-S-R catalog." },
-      { property: "og:title", content: "Sign in — SES P-S-R Visualizer" },
-      { property: "og:description", content: "Sign in with your SES company account to open the P-S-R catalog." },
+      { title: "Sign in — P-S-R Visualizer" },
+      { name: "description", content: "Sign in with your company account to open the P-S-R catalog." },
+      { property: "og:title", content: "Sign in — P-S-R Visualizer" },
+      { property: "og:description", content: "Sign in with your company account to open the P-S-R catalog." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -73,9 +73,9 @@ function AuthPage() {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="w-full max-w-sm space-y-6 rounded-2xl border bg-card p-8 shadow-sm">
         <div>
-          <Link to="/auth" className="font-display text-2xl font-bold text-primary">SES</Link>
+          <Link to="/auth" className="font-display text-2xl font-bold text-primary">PSR</Link>
           <h1 className="mt-2 text-xl font-semibold">{mode === "in" ? "Sign in" : "Create account"}</h1>
-          <p className="text-sm text-muted-foreground">Use your @ses.com company account.</p>
+          <p className="text-sm text-muted-foreground">Use your company account.</p>
         </div>
         <Button variant="outline" className="w-full" onClick={google}>Continue with Google</Button>
         <form onSubmit={submit} className="space-y-3">

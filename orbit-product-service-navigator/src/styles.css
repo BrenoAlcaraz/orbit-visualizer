@@ -211,9 +211,9 @@
 .catalog-domains { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; margin-left: auto; padding-bottom: 8px; }
 .catalog-highlight { margin-left: 18px; max-width: 100%; }
 .visualizer-brand { display: flex; align-items: center; gap: 20px; min-width: 0; flex: 1 1 740px; }
-.ses-logo-button { height: auto; padding: 0; flex-shrink: 0; border-radius: 0; background: var(--logo-surface); }
-.ses-logo-button:hover { background: var(--logo-surface); }
-.ses-logo-image { width: 175px; height: 60px; object-fit: contain; }
+.psr-logo-button { height: auto; padding: 0; flex-shrink: 0; border-radius: 0; background: var(--logo-surface); }
+.psr-logo-button:hover { background: var(--logo-surface); }
+.psr-logo-image { width: 175px; height: 60px; object-fit: contain; }
 .visualizer-heading { min-width: 0; border-left: 1px solid var(--brand-violet); padding-left: 20px; }
 .visualizer-heading h1 { font-size: 24px; line-height: 30px; font-weight: 300; color: var(--brand-violet); }
 .visualizer-heading p { margin-top: 4px; font-size: 14px; line-height: 20px; color: var(--muted-foreground); }
@@ -238,7 +238,7 @@
 }
 @media (max-width: 480px) {
   .visualizer-brand { gap: 12px; }
-  .ses-logo-image { width: 110px; height: 42px; }
+  .psr-logo-image { width: 110px; height: 42px; }
   .visualizer-heading { padding-left: 12px; }
   .visualizer-heading h1 { font-size: 18px; line-height: 24px; }
   .visualizer-heading p { font-size: 12px; line-height: 16px; }

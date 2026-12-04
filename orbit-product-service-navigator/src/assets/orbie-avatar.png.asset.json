@@ -1,11 +1,5 @@
 {
-  "version": 1,
-  "asset_id": "6d125819-c02f-4a6a-96ac-4232d48a93ad",
-  "project_id": "d9501aa5-6217-4b46-85ee-05f7e88239c4",
-  "url": "/__l5e/assets-v1/6d125819-c02f-4a6a-96ac-4232d48a93ad/orbie-avatar.png",
-  "r2_key": "a/v1/d9501aa5-6217-4b46-85ee-05f7e88239c4/6d125819-c02f-4a6a-96ac-4232d48a93ad/orbie-avatar.png",
-  "original_filename": "orbie-avatar.png",
-  "size": 307115,
-  "content_type": "image/png",
-  "created_at": "2026-11-05T20:37:21Z"
+  "url": "/orbie-avatar.svg",
+  "width": 88,
+  "height": 88
 }

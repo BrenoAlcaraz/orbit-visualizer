@@ -109,7 +109,7 @@ export function ProductTrace({ items, graph, byId, onOpen }: { items: Item[]; gr
 }
 
 export function ArchitectureView({ items, graph, byId, onOpen, initial }: { items: Item[]; graph: Graph; byId: Map<string, Item>; onOpen: (id: string) => void; initial: string | null }) {
-  const [fid, setFid] = useState<string | null>(initial ?? "r-betzdorf");
+  const [fid, setFid] = useState<string | null>(initial ?? null);
   const focus = fid ? byId.get(fid) : undefined;
   const imp = fid ? [...ancestors(graph, fid)].map((x) => byId.get(x)!).filter(Boolean) : [];
   return (

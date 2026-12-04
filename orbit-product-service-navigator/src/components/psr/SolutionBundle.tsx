@@ -7,7 +7,7 @@ import { StatusBadge } from "./StatusBadge";
 import { download, type Item } from "@/lib/catalog";
 import { addBundleComponent, componentSourceRow, saveBundle, type SavedBundle } from "@/lib/solution-components";
 
-const STORAGE_KEY = "ses-psr-saved-bundles";
+const STORAGE_KEY = "psr-saved-bundles";
 
 export function SolutionBundle({ components, allComponents, onOpen, ids, name, onIdsChange, onNameChange }: { components: Item[]; allComponents: Item[]; onOpen: (id: string) => void; ids: string[]; name: string; onIdsChange: (ids: string[]) => void; onNameChange: (name: string) => void }) {
   const [saved, setSaved] = useState<SavedBundle[]>([]);
@@ -27,12 +27,12 @@ export function SolutionBundle({ components, allComponents, onOpen, ids, name, o
   };
   const startNew = () => { setEditing(null); onIdsChange([]); onNameChange(""); };
   return <div className="grid items-start gap-6 lg:grid-cols-2">
-    <section aria-label="Designed solution bundle" className="min-w-0 space-y-4 rounded-lg border-2 border-dashed border-primary/40 p-4" onDragOver={(event) => { event.preventDefault(); event.dataTransfer.dropEffect = "copy"; }} onDrop={(event) => { event.preventDefault(); add(event.dataTransfer.getData("application/x-ses-component")); }}>
+    <section aria-label="Designed solution bundle" className="min-w-0 space-y-4 rounded-lg border-2 border-dashed border-primary/40 p-4" onDragOver={(event) => { event.preventDefault(); event.dataTransfer.dropEffect = "copy"; }} onDrop={(event) => { event.preventDefault(); add(event.dataTransfer.getData("application/x-psr-component")); }}>
       <div className="flex items-center justify-between gap-2">
         <h3 className="font-semibold">Designed solution bundle ({selected.length})</h3>
         <div className="flex gap-1">
           <Button variant="ghost" size="icon" aria-label="New bundle" title="New bundle" onClick={startNew}><FilePlus className="size-4" /></Button>
-          <Button variant="ghost" size="icon" disabled={!selected.length} aria-label="Download bundle" title="Download bundle" onClick={() => download(`${(name.trim() || "ses-designed-solution-bundle").replace(/[^\w-]+/g, "-")}.json`, JSON.stringify({ name, status: "draft", components: selected.map((item) => ({ id: item.id, name: item.name, sourceRow: componentSourceRow(item.id) })) }, null, 2), "application/json")}><Download className="size-4" /></Button>
+          <Button variant="ghost" size="icon" disabled={!selected.length} aria-label="Download bundle" title="Download bundle" onClick={() => download(`${(name.trim() || "designed-solution-bundle").replace(/[^\w-]+/g, "-")}.json`, JSON.stringify({ name, status: "draft", components: selected.map((item) => ({ id: item.id, name: item.name, sourceRow: componentSourceRow(item.id) })) }, null, 2), "application/json")}><Download className="size-4" /></Button>
         </div>
       </div>
       <div className="flex gap-2">
@@ -51,7 +51,7 @@ export function SolutionBundle({ components, allComponents, onOpen, ids, name, o
     </section>
     <section aria-label="Available product components" className="min-w-0 space-y-3">
       <h3 className="border-b pb-3 font-semibold">Product components ({components.length})</h3>
-      <div className="divide-y">{components.map((item) => <div key={item.id} draggable onDragStart={(event) => { event.dataTransfer.setData("application/x-ses-component", item.id); event.dataTransfer.effectAllowed = "copy"; }} className="flex items-center gap-2 py-3">
+      <div className="divide-y">{components.map((item) => <div key={item.id} draggable onDragStart={(event) => { event.dataTransfer.setData("application/x-psr-component", item.id); event.dataTransfer.effectAllowed = "copy"; }} className="flex items-center gap-2 py-3">
         <GripVertical className="size-4 shrink-0 text-muted-foreground" aria-hidden />
         <div className="min-w-0 flex-1"><Button variant="ghost" className="h-auto max-w-full justify-start whitespace-normal px-0 py-1 text-left" onClick={() => onOpen(item.id)}>{item.name}</Button><div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground"><StatusBadge status={item.status} /><span>Product Catalog · E{componentSourceRow(item.id)}</span></div></div>
         <Button variant="outline" size="icon" disabled={ids.includes(item.id)} aria-label={`Add ${item.name} to bundle`} title={`Add ${item.name} to bundle`} onClick={() => add(item.id)}><Plus className="size-4" /></Button>

@@ -1,0 +1,623 @@
+{
+  "sourceFile": "PSR-Synthetic_Catalog.xlsx",
+  "components": [
+    {
+      "id": "p--product-037",
+      "sourceRow": 38,
+      "name": "Product 037",
+      "bundles": "Product 159",
+      "relatedProducts": "Product 238"
+    },
+    {
+      "id": "p--product-038",
+      "sourceRow": 39,
+      "name": "Product 038",
+      "bundles": "Product 159",
+      "relatedProducts": "Product 238"
+    },
+    {
+      "id": "p--product-039",
+      "sourceRow": 40,
+      "name": "Product 039",
+      "bundles": "Product 159",
+      "relatedProducts": "Product 239"
+    },
+    {
+      "id": "p--product-056",
+      "sourceRow": 57,
+      "name": "Product 056",
+      "bundles": "Product 056",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-057",
+      "sourceRow": 58,
+      "name": "Product 057",
+      "bundles": "Product 057",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-058",
+      "sourceRow": 59,
+      "name": "Product 058",
+      "bundles": "Product 176, Product 177, Product 178, Product 179, Product 180, Product 181, Product 182, Product 183",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-059",
+      "sourceRow": 60,
+      "name": "Product 059",
+      "bundles": "Product 176, Product 177, Product 178, Product 179, Product 180, Product 182",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-060",
+      "sourceRow": 61,
+      "name": "Product 060",
+      "bundles": "Product 176, Product 179, Product 180",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-061",
+      "sourceRow": 62,
+      "name": "Product 061",
+      "bundles": "Product 176, Product 177, Product 178, Product 179, Product 180",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-062",
+      "sourceRow": 63,
+      "name": "Product 062",
+      "bundles": "Product 183, Product 184",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-015-r64",
+      "sourceRow": 64,
+      "name": "Product 015",
+      "bundles": "Product 185",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-063",
+      "sourceRow": 65,
+      "name": "Product 063",
+      "bundles": "Product 186",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-064",
+      "sourceRow": 66,
+      "name": "Product 064",
+      "bundles": "Product 186",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-065",
+      "sourceRow": 67,
+      "name": "Product 065",
+      "bundles": "Product 187",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-066",
+      "sourceRow": 68,
+      "name": "Product 066",
+      "bundles": "Product 187",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-067",
+      "sourceRow": 69,
+      "name": "Product 067",
+      "bundles": "Product 188",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-068",
+      "sourceRow": 70,
+      "name": "Product 068",
+      "bundles": "Product 188",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-069",
+      "sourceRow": 71,
+      "name": "Product 069",
+      "bundles": "Product 069",
+      "relatedProducts": "Product 200"
+    },
+    {
+      "id": "p--product-070",
+      "sourceRow": 72,
+      "name": "Product 070",
+      "bundles": "Product 070",
+      "relatedProducts": "Product 200"
+    },
+    {
+      "id": "p--product-071",
+      "sourceRow": 73,
+      "name": "Product 071",
+      "bundles": "Product 189, Product 190, Product 191, Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-072",
+      "sourceRow": 74,
+      "name": "Product 072",
+      "bundles": "Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-073",
+      "sourceRow": 75,
+      "name": "Product 073",
+      "bundles": "Product 026, Product 027, Product 019, Product 020, Product 021, Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-074",
+      "sourceRow": 76,
+      "name": "Product 074",
+      "bundles": "Product 189, Product 190, Product 191, Product 026, Product 027, Product 019, Product 020, Product 021, Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-075",
+      "sourceRow": 77,
+      "name": "Product 075",
+      "bundles": "Product 189, Product 190, Product 191",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-076",
+      "sourceRow": 78,
+      "name": "Product 076",
+      "bundles": "Product 189, Product 190, Product 191",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-077",
+      "sourceRow": 79,
+      "name": "Product 077",
+      "bundles": "Product 189, Product 190, Product 191, Product 026, Product 027, Product 019, Product 020, Product 021, Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-078",
+      "sourceRow": 80,
+      "name": "Product 078",
+      "bundles": "Product 189, Product 190, Product 191, Product 026, Product 027, Product 019, Product 020, Product 021, Product 018, Product 017, Product 025, Product 031, Product 032, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-079",
+      "sourceRow": 81,
+      "name": "Product 079",
+      "bundles": "Product 189, Product 190, Product 191, Product 026, Product 027, Product 019, Product 020, Product 021, Product 018, Product 017, Product 025, Product 031, Product 032, Product 194, Product 195, Product 184, Product 192, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-080",
+      "sourceRow": 82,
+      "name": "Product 080",
+      "bundles": "Product 196",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-081",
+      "sourceRow": 83,
+      "name": "Product 081",
+      "bundles": "Product 196",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-082",
+      "sourceRow": 84,
+      "name": "Product 082",
+      "bundles": "Product 196",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-083",
+      "sourceRow": 85,
+      "name": "Product 083",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-084",
+      "sourceRow": 86,
+      "name": "Product 084",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-085",
+      "sourceRow": 87,
+      "name": "Product 085",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-086",
+      "sourceRow": 88,
+      "name": "Product 086",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-087",
+      "sourceRow": 89,
+      "name": "Product 087",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-088",
+      "sourceRow": 90,
+      "name": "Product 088",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-089",
+      "sourceRow": 91,
+      "name": "Product 089",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-090",
+      "sourceRow": 92,
+      "name": "Product 090",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-091",
+      "sourceRow": 93,
+      "name": "Product 091",
+      "bundles": "Product 197",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-092",
+      "sourceRow": 94,
+      "name": "Product 092",
+      "bundles": "Product 026, Product 027, Product 019",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-093",
+      "sourceRow": 95,
+      "name": "Product 093",
+      "bundles": "Product 026, Product 027, Product 019, Product 020, Product 021",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-094",
+      "sourceRow": 96,
+      "name": "Product 094",
+      "bundles": "Product 026, Product 027, Product 019, Product 020, Product 021",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-095",
+      "sourceRow": 97,
+      "name": "Product 095",
+      "bundles": "Product 026, Product 019",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-096",
+      "sourceRow": 98,
+      "name": "Product 096",
+      "bundles": "Product 189, Product 190, Product 191, Product 018, Product 017, Product 025, Product 031, Product 032, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-097",
+      "sourceRow": 99,
+      "name": "Product 097",
+      "bundles": "Product 018, Product 017, Product 025, Product 031, Product 032, Product 193",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-098",
+      "sourceRow": 100,
+      "name": "Product 098",
+      "bundles": "Product 198",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-099",
+      "sourceRow": 101,
+      "name": "Product 099",
+      "bundles": "Product 198",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-100",
+      "sourceRow": 102,
+      "name": "Product 100",
+      "bundles": "Product 198",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-101",
+      "sourceRow": 103,
+      "name": "Product 101",
+      "bundles": "Product 198",
+      "relatedProducts": ""
+    },
+    {
+      "id": "p--product-102",
+      "sourceRow": 104,
+      "name": "Product 102",
+      "bundles": "Product 199",
+      "relatedProducts": ""
+    }
+  ],
+  "mappings": [
+    {
+      "sourceRow": 26,
+      "bundles": "Product 188",
+      "component": "Product 067",
+      "domains": "Not Applicable",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 27,
+      "bundles": "Product 188",
+      "component": "Product 068",
+      "domains": "Not Applicable",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 28,
+      "bundles": "Product 187",
+      "component": "Product 061",
+      "domains": "Not Applicable",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 29,
+      "bundles": "Product 187",
+      "component": "Component 012",
+      "domains": "Not Applicable",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 30,
+      "bundles": "Product 189",
+      "component": "Component 013",
+      "domains": "Terrestrial Network Services",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 31,
+      "bundles": "Product 189",
+      "component": "Component 014",
+      "domains": "",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 32,
+      "bundles": "Product 189",
+      "component": "Component 015",
+      "domains": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 041"
+    },
+    {
+      "sourceRow": 33,
+      "bundles": "Product 189",
+      "component": "Component 016",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 34,
+      "bundles": "Product 189",
+      "component": "Component 017",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 35,
+      "bundles": "Product 189",
+      "component": "Component 018",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 36,
+      "bundles": "Product 189",
+      "component": "Component 019",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 37,
+      "bundles": "Product 189",
+      "component": "Component 020",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 38,
+      "bundles": "Product 189",
+      "component": "Component 021",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 39,
+      "bundles": "Product 189",
+      "component": "Component 022",
+      "domains": "Platform Services, Terrestrial Services",
+      "cfs": "CFS 083, CFS 081"
+    },
+    {
+      "sourceRow": 40,
+      "bundles": "Component 016\nComponent 036\nComponent 026",
+      "component": "Product 080",
+      "domains": "Terminal Servies",
+      "cfs": "CFS 002"
+    },
+    {
+      "sourceRow": 41,
+      "bundles": "Product 190",
+      "component": "Component 023",
+      "domains": "Terrestrial Network Services",
+      "cfs": "CFS 084"
+    },
+    {
+      "sourceRow": 42,
+      "bundles": "Product 190",
+      "component": "Component 024",
+      "domains": "",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 43,
+      "bundles": "Product 190",
+      "component": "Component 025",
+      "domains": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 041"
+    },
+    {
+      "sourceRow": 44,
+      "bundles": "Product 190",
+      "component": "Component 026",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 45,
+      "bundles": "Product 190",
+      "component": "Component 027",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 46,
+      "bundles": "Product 190",
+      "component": "Component 028",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 47,
+      "bundles": "Product 190",
+      "component": "Component 029",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 48,
+      "bundles": "Product 190",
+      "component": "Component 030",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 49,
+      "bundles": "Product 190",
+      "component": "Component 031",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 50,
+      "bundles": "Product 190",
+      "component": "Component 032",
+      "domains": "Platform Services, Terrestrial Services",
+      "cfs": "CFS 083, CFS 081"
+    },
+    {
+      "sourceRow": 51,
+      "bundles": "Product 191",
+      "component": "Component 033",
+      "domains": "Terrestrial Network Services",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 52,
+      "bundles": "Product 191",
+      "component": "Component 034",
+      "domains": "",
+      "cfs": ""
+    },
+    {
+      "sourceRow": 53,
+      "bundles": "Product 191",
+      "component": "Component 035",
+      "domains": "Satellite Services, Terrestrial Network Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 041"
+    },
+    {
+      "sourceRow": 54,
+      "bundles": "Product 191",
+      "component": "Component 036",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 55,
+      "bundles": "Product 191",
+      "component": "Component 037",
+      "domains": "Satellite Services, Gateway Services, Platform Services, Terminal Services",
+      "cfs": "CFS 036, CFS 081, CFS 020, CFS 002"
+    },
+    {
+      "sourceRow": 56,
+      "bundles": "Product 191",
+      "component": "Component 038",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 57,
+      "bundles": "Product 191",
+      "component": "Component 039",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 58,
+      "bundles": "Product 191",
+      "component": "Component 040",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 59,
+      "bundles": "Product 191",
+      "component": "Component 041",
+      "domains": "Professional Services",
+      "cfs": "CFS 082"
+    },
+    {
+      "sourceRow": 60,
+      "bundles": "Product 191",
+      "component": "Component 042",
+      "domains": "Platform Services, Terrestrial Services",
+      "cfs": "CFS 083, CFS 081"
+    },
+    {
+      "sourceRow": 61,
+      "bundles": "Product 194\nProduct 195",
+      "component": "Component 043",
+      "domains": "Satellite Services",
+      "cfs": "CFS 085"
+    },
+    {
+      "sourceRow": 62,
+      "bundles": "Product 194\nProduct 195",
+      "component": "Component 044",
+      "domains": "Satellite Services, Gateway Services, Platform Services",
+      "cfs": "CFS 036, CFS 081, CFS 020"
+    }
+  ]
+}

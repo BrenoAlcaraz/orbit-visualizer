@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="213" height="73" viewBox="0 0 213 73" role="img" aria-label="PSR">
+  <rect x="2" y="2" width="69" height="69" rx="16" fill="#1f4fd8"/>
+  <circle cx="36.5" cy="36.5" r="17" fill="none" stroke="#fff" stroke-width="4"/>
+  <circle cx="52" cy="21" r="5" fill="#fff"/>
+  <text x="84" y="48" font-family="Mulish, Arial, sans-serif" font-size="34" font-weight="800" fill="#1f4fd8">PSR</text>
+</svg>

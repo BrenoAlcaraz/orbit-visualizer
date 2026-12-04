@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794250639238,
+      "tag": "0000_restore_public_catalog_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794323172275,
+      "tag": "0001_require_auth_and_company_email",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796157356295,
+      "tag": "0002_restrict_catalog_reads_to_company_accounts",
+      "breakpoints": true
+    }
+  ]
+}

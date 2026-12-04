@@ -1,0 +1,2 @@
+revoke execute on function public.has_role(uuid, app_role), public.is_reviewer(uuid), public.claim_first_admin(), public.grant_role_by_email(text, app_role), public.list_role_members(), public.review_change_request(uuid, boolean, text) from public, anon;
+grant execute on function public.has_role(uuid, app_role), public.is_reviewer(uuid), public.claim_first_admin(), public.grant_role_by_email(text, app_role), public.list_role_members(), public.review_change_request(uuid, boolean, text) to authenticated;

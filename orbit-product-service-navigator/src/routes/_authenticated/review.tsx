@@ -11,9 +11,9 @@ import { Input } from "@/components/ui/input";
 export const Route = createFileRoute("/_authenticated/review")({
   head: () => ({
     meta: [
-      { title: "Change requests — SES P-S-R Simulator" },
+      { title: "Change requests — P-S-R Simulator" },
       { name: "description", content: "Owners' proposed catalog edits awaiting P-S-R team review." },
-      { property: "og:title", content: "Change requests — SES P-S-R Simulator" },
+      { property: "og:title", content: "Change requests — P-S-R Simulator" },
       { property: "og:description", content: "Review and publish proposed catalog edits." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

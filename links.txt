@@ -1,0 +1,62 @@
+DELIMITERS PER COLUMN (cells containing each; only multi-value-looking columns)
+  'Product Catalog'.'vertical': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 15, 'slash': 0}  items=4 whole=6
+  'Product Catalog'.'Product Line': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 24, 'slash': 0}  items=14 whole=22
+  'Product Catalog'.'Product - marketing name': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 22, 'slash': 0}  items=71 whole=61
+  'Product Catalog'.'Related Products': {'semicolon': 0, 'newline': 0, 'pipe': 1, 'comma': 8, 'slash': 0}  items=42 whole=15
+  'Product Catalog'.'owner': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 6, 'slash': 0}  items=16 whole=17
+  'Products2Services'.'Standard Product/Designed Solution/Bespoke Solution': {'semicolon': 0, 'newline': 30, 'pipe': 0, 'comma': 0, 'slash': 0}  items=95 whole=72
+  'Products2Services'.'Services by Domain': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 105, 'slash': 0}  items=17 whole=22
+  'Products2Services'.'ArcheType CFS': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 70, 'slash': 0}  items=24 whole=21
+  'Service Catalog CFS-to-RFS'.'CFS Name': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 7}  items=80 whole=80
+  'Service Catalog CFS-to-RFS'.'CFS Description': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 9, 'slash': 0}  items=18 whole=12
+  'Service Catalog CFS-to-RFS'.'RFS': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 66}  items=99 whole=99
+  'Service Catalog CFS-to-RFS'.'Realization Role': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 15, 'slash': 0}  items=136 whole=113
+  'RFS-to-Resources'.'RFS Name': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 32}  items=110 whole=110
+  'RFS-to-Resources'.'Purpose': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 34, 'slash': 0}  items=174 whole=109
+  'RFS-to-Resources'.'Mapped Physical Resources': {'semicolon': 83, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 83}  items=106 whole=90
+  'RFS-to-Resources'.'Mapped Logical Resources': {'semicolon': 109, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 80}  items=180 whole=109
+  'RFS-to-Resources'.'Mapped Resource Functions': {'semicolon': 72, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 79}  items=119 whole=98
+  'RFS-to-Resources'.'Mapping Logic / Boundary': {'semicolon': 65, 'newline': 0, 'pipe': 0, 'comma': 49, 'slash': 0}  items=139 whole=68
+  'Resource Catalog'.'Associated Products': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 53, 'slash': 0}  items=100 whole=18
+  'Resource Catalog'.'name': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 4}  items=53 whole=53
+  'Resource Catalog'.'description': {'semicolon': 2, 'newline': 0, 'pipe': 0, 'comma': 12, 'slash': 1}  items=78 whole=53
+  'Resource Catalog'.'P-S-R Attributes': {'semicolon': 52, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 1}  items=155 whole=48
+  'Resource Catalog'.'Availability/Logistics Attributes': {'semicolon': 44, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 0}  items=86 whole=34
+  'Resource Catalog'.'Applicability': {'semicolon': 3, 'newline': 0, 'pipe': 0, 'comma': 34, 'slash': 2}  items=67 whole=48
+  'Resources-to-Components'.'Associated Physical Resource': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 283, 'slash': 202}  items=53 whole=14
+  'Resources-to-Components'.'name': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 130}  items=266 whole=266
+  'Resources-to-Components'.'description': {'semicolon': 0, 'newline': 0, 'pipe': 0, 'comma': 87, 'slash': 0}  items=417 whole=280
+  'Resources-to-Components'.'P-S-R Attributes': {'semicolon': 222, 'newline': 0, 'pipe': 0, 'comma': 2, 'slash': 5}  items=676 whole=227
+  'Resources-to-Components'.'Availability/Logistics Attributes': {'semicolon': 6, 'newline': 0, 'pipe': 0, 'comma': 0, 'slash': 0}  items=24 whole=6
+  'Resources-to-Components'.'Applicability': {'semicolon': 27, 'newline': 0, 'pipe': 0, 'comma': 50, 'slash': 5}  items=287 whole=237
+
+LINKS (A items found in B), directional, no values shown
+  'Service Catalog CFS-to-RFS'.'RFS' --> 'RFS-to-Resources'.'RFS Name' [split]: 99/99 items = 100% (target has 110)
+  'Resource Catalog'.'domain' --> 'Resources-to-Components'.'domain' [whole]: 5/5 items = 100% (target has 5)
+  'Resource Catalog'.'domain' --> 'Resources-to-Components'.'domain' [split]: 5/5 items = 100% (target has 5)
+  'Resource Catalog'.'Associated Products' --> 'Product Catalog'.'Product SKU - marketing name' [whole]: 100/100 items = 100% (target has 102)
+  'Resource Catalog'.'Associated Products' --> 'Product Catalog'.'Product SKU - marketing name' [split]: 100/100 items = 100% (target has 102)
+  'Resource Catalog'.'name' --> 'Resources-to-Components'.'Associated Physical Resource' [split]: 53/53 items = 100% (target has 53)
+  'Resources-to-Components'.'domain' --> 'Resource Catalog'.'domain' [whole]: 5/5 items = 100% (target has 5)
+  'Resources-to-Components'.'domain' --> 'Resource Catalog'.'domain' [split]: 5/5 items = 100% (target has 5)
+  'Resources-to-Components'.'Associated Physical Resource' --> 'Resource Catalog'.'name' [split]: 53/53 items = 100% (target has 53)
+  'Service Catalog CFS-to-RFS'.'RFS' --> 'RFS-to-Resources'.'RFS Name' [whole]: 98/99 items = 99% (target has 110)
+  'Resources-to-Components'.'Associated Physical Resource' --> 'Resource Catalog'.'name' [whole]: 52/53 items = 98% (target has 53)
+  'Product Catalog'.'Product SKU - marketing name' --> 'Resource Catalog'.'Associated Products' [split]: 100/102 items = 98% (target has 100)
+  'Service Catalog CFS-to-RFS'.'RFS ID' --> 'RFS-to-Resources'.'Service ID' [whole]: 96/99 items = 97% (target has 111)
+  'Service Catalog CFS-to-RFS'.'RFS ID' --> 'RFS-to-Resources'.'Service ID' [split]: 96/99 items = 97% (target has 111)
+  'RFS-to-Resources'.'RFS Name' --> 'Service Catalog CFS-to-RFS'.'RFS' [split]: 99/110 items = 90% (target has 99)
+  'RFS-to-Resources'.'RFS Name' --> 'Service Catalog CFS-to-RFS'.'RFS' [whole]: 98/110 items = 89% (target has 99)
+  'Service Catalog CFS-to-RFS'.'Service by Domain ' --> 'Products2Services'.'Services by Domain' [split]: 7/8 items = 88% (target has 17)
+  'RFS-to-Resources'.'Service ID' --> 'Service Catalog CFS-to-RFS'.'RFS ID' [whole]: 96/111 items = 86% (target has 99)
+  'RFS-to-Resources'.'Service ID' --> 'Service Catalog CFS-to-RFS'.'RFS ID' [split]: 96/111 items = 86% (target has 99)
+  'Products2Services'.'ArcheType CFS' --> 'Service Catalog CFS-to-RFS'.'CFS Name' [whole]: 18/24 items = 75% (target has 80)
+  'Products2Services'.'ArcheType CFS' --> 'Service Catalog CFS-to-RFS'.'CFS Name' [split]: 18/24 items = 75% (target has 80)
+  'Service Catalog CFS-to-RFS'.'Service by Domain ' --> 'Products2Services'.'Services by Domain' [whole]: 6/8 items = 75% (target has 22)
+  'Resource Catalog'.'domain' --> 'Resources-to-Components'.'description' [split]: 3/5 items = 60% (target has 417)
+  'Resources-to-Components'.'domain' --> 'Resources-to-Components'.'description' [split]: 3/5 items = 60% (target has 417)
+  'Products2Services'.'Standard Product/Designed Solution/Bespoke Solution' --> 'Products2Services'.'Commercial Product Components' [whole]: 49/95 items = 52% (target has 264)
+  'Products2Services'.'Standard Product/Designed Solution/Bespoke Solution' --> 'Products2Services'.'Commercial Product Components' [split]: 49/95 items = 52% (target has 264)
+  'Product Catalog'.'Product Line' --> 'Resource Catalog'.'Applicability' [split]: 6/14 items = 43% (target has 67)
+  'Products2Services'.'Services by Domain' --> 'Service Catalog CFS-to-RFS'.'Service by Domain ' [whole]: 7/17 items = 41% (target has 8)
+  'Products2Services'.'Services by Domain' --> 'Service Catalog CFS-to-RFS'.'Service by Domain ' [split]: 7/17 items = 41% (target has 8)
