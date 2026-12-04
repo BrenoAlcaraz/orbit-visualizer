@@ -1,0 +1,6 @@
+# Local logs (supabase-start.log contains the local stack keys)
+*.log
+
+# Supabase CLI local state
+orbit-product-service-navigator/supabase/.branches/
+orbit-product-service-navigator/supabase/.temp/
